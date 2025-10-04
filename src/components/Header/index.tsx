@@ -1,11 +1,11 @@
 import React, { forwardRef } from 'react';
-import React, { forwardRef } from 'react';
+import React from 'react';
 import { ROUTES } from 'utils/consts';
 import { Link } from 'react-router-dom';
 import { startGithubOAuth } from 'utils/githubAuth';
 import 'components/Header/index.css';
 
-const Header = forwardRef<HTMLHeadElement>((props, ref) => (
+const Header = React.forwardRef<HTMLHeadElement>((props, ref) => (
   <header className="header__container" ref={ref}>
     <Link to={ROUTES.MAIN} className="header__link">
       <svg width="50" height="50">
