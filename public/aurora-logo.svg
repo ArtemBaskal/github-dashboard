@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aurora-gradient" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1FD1F9"/>
+      <stop offset="1" stop-color="#654FF0"/>
+    </linearGradient>
+    <linearGradient id="aurora-shine" x1="18" y1="46" x2="46" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#aurora-gradient)"/>
+  <path d="M20.5 43.5C20.5 34.1634 28.1634 26.5 37.5 26.5H44V20.5H37.5C25.402 20.5 15.5 30.402 15.5 42.5V43.5H20.5Z" fill="url(#aurora-shine)"/>
+  <path d="M43.5 37.5C43.5 46.8366 35.8366 54.5 26.5 54.5H20V48.5H26.5C38.598 48.5 48.5 38.598 48.5 26.5V25.5H43.5V37.5Z" fill="white" opacity="0.85"/>
+  <circle cx="32" cy="32" r="10" stroke="white" stroke-width="3" opacity="0.7"/>
+</svg>
