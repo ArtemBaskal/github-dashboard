@@ -21,6 +21,7 @@
 .header__brand-mark {
     width: 3.6rem;
     height: 3.6rem;
+    display: block;
 }
 
 .header__link--name {
