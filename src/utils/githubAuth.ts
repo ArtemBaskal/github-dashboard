@@ -117,6 +117,7 @@ export const startGithubOAuth = () => {
       window.alert('GitHub OAuth is not configured. Please set REACT_APP_GITHUB_CLIENT_ID.');
     }
 
+    return;
   }
 
   if (typeof window === 'undefined') {
@@ -127,7 +128,7 @@ export const startGithubOAuth = () => {
   storeState(state);
 
   const params = new URLSearchParams({
-    client_id: clientId || '',
+    client_id: clientId,
     redirect_uri: getRedirectUri(),
     scope: getScope(),
     state,
