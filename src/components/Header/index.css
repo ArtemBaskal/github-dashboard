@@ -1,5 +1,9 @@
 .header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     height: 5rem;
+    padding: 0 2rem;
     background-color: var(--purple-base);
     background-image: var(--blue-gradient);
 }
@@ -7,6 +11,7 @@
 .header__link {
     display: flex;
     align-items: center;
+    gap: 1.2rem;
     width: fit-content;
 }
 
@@ -22,4 +27,34 @@
 .header__link:hover .header__link--name,
 .header__link:focus .header__link--name {
     color: var(--gray-e5);
+}
+
+.header__auth-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    padding: 0.8rem 1.6rem;
+    border: 0;
+    border-radius: 9999px;
+    background-color: var(--white-base);
+    color: var(--purple-base);
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.header__auth-button:hover,
+.header__auth-button:focus {
+    background-color: var(--gray-e5);
+    box-shadow: var(--shadow-base);
+}
+
+.header__auth-button:focus {
+    outline: none;
+}
+
+.header__auth-button:active {
+    transform: translateY(1px);
 }
