@@ -1,7 +1,11 @@
 .profile__container {
-    background-color: var(--white-base);
-    padding: 1rem 0 2.5rem;
+    background-color: var(--surface-panel);
+    padding: 1.6rem 0 2.8rem;
     align-items: center;
+    border-radius: 1.6rem;
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 14px 32px rgba(8, 11, 24, 0.45);
+    color: var(--text-primary);
 }
 
 .profile__link {
@@ -13,7 +17,7 @@
     width: var(--side-size);
     height: var(--side-size);
     border-radius: 50%;
-    box-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.25);
     transform: scale(1);
     opacity: 1;
     transition-property: opacity, transform;
@@ -37,7 +41,7 @@
 
 .profile__contributions {
     text-align: center;
-    color: var(--black-base);
+    color: var(--text-secondary);
     max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -48,5 +52,5 @@
 .profile__link:hover .profile__avatar ~ .profile__contributions,
 .profile__link:focus .profile__avatar ~ .profile__contributions,
 .profile__contributions:hover {
-    color: var(--pink-base);
+    color: var(--accent-electric);
 }
