@@ -19,6 +19,14 @@
     --medium: 2;
     --high: 3;
     --shadow-base: 0 0 0 3px rgba(0, 123, 255, .5);
+    --bg-body: #050b18;
+    --surface-panel: #0f172a;
+    --surface-card: #16213a;
+    --surface-card-hover: #1f2b4a;
+    --border-subtle: rgba(148, 163, 184, 0.3);
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5f5;
+    --accent-electric: #38bdf8;
 }
 
 * {
@@ -34,7 +42,12 @@
 }
 
 a, a:visited {
-    color: initial;
+    color: var(--accent-electric);
+}
+
+a:hover,
+a:focus {
+    color: var(--light-base);
 }
 
 html {
@@ -47,6 +60,8 @@ body {
     font-size: 1.6rem;
     font-weight: 400;
     text-overflow: ellipsis;
+    background-color: var(--bg-body);
+    color: var(--text-primary);
 }
 
 a:hover,
