@@ -1,5 +1,5 @@
 .paginator__container {
-    padding: 1rem 0;
+    padding: 1.6rem 0 4rem;
     display: flex;
     justify-content: center;
     font-weight: 200;
@@ -9,27 +9,29 @@
 .paginator__button {
     line-height: 1.5;
     text-align: center;
-    padding: 0.7rem 1.2rem;
-    color: var(--purple-base);
+    padding: 0.7rem 1.4rem;
+    color: var(--text-primary);
     cursor: pointer;
     user-select: none;
-    background: var(--white-base);
-    border: 1px solid var(--gray-e5);
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .paginator__button:enabled:hover,
 .paginator__button:enabled:focus {
-    background-color: var(--lightblue);
+    background-color: var(--surface-card-hover);
+    transform: translateY(-2px);
 }
 
 .paginator__button:disabled {
-    color: var(--lightgray);
+    color: var(--gray-9);
     cursor: default;
 }
 
 .paginator__button--pressed {
     color: var(--white-base) !important;
-    border: 1px solid var(--lightgray);
+    border: 1px solid var(--border-subtle);
     background-color: var(--purple-base);
     background-image: var(--purple-gradient);
 }

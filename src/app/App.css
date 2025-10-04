@@ -1,10 +1,15 @@
 .container {
-    width: 100vw;
-    min-height: 85vh;
+    width: 100%;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.12), transparent 45%),
+                radial-gradient(circle at bottom right, rgba(101, 79, 240, 0.16), transparent 35%);
+    padding-bottom: 6rem;
 }
 
 .main-content {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 2.4rem;
+    width: 100%;
 }

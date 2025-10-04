@@ -1,53 +1,78 @@
 .repo-card__container {
-    font-weight: 200;
-    overflow-wrap: break-word;
-    margin-top: 1.2rem;
-    position: relative;
-    font-weight: 200;
+    width: 100%;
+    display: flex;
+}
+
+.repo-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.6rem;
+    width: 100%;
+    padding: 2.4rem;
+    border-radius: 1.6rem;
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 18px 34px rgba(8, 11, 24, 0.55);
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    color: var(--text-primary);
+}
+
+.repo-card:hover,
+.repo-card:focus-within {
+    background: var(--surface-card-hover);
+    transform: translateY(-4px);
+    box-shadow: 0 22px 40px rgba(8, 11, 24, 0.6);
 }
 
 .repo-card__name {
     text-decoration: none;
+    color: inherit;
 }
 
 .repo-card__name:focus {
-    color: var(--purple-base);
+    color: var(--accent-electric);
     outline: 0;
 }
 
 .repo-card__name--link {
-    color: var(--black-base);
+    color: var(--accent-electric);
     font-weight: 300;
 }
 
 .repo-card__name--title {
-    margin-bottom: 1rem;
-    font-weight: 500;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    font-size: 1.8rem;
 }
 
-.repo-card__name--link:hover,
-.repo-card__name--link:focus {
-    text-decoration: underline;
+.repo-card__point {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text-secondary);
+    font-size: 1.4rem;
+}
+
+.repo-card__point--last-edited {
+    position: relative;
+    left: 0;
+    font-size: 1.3rem;
 }
 
 .icon--purple {
-    color: var(--purple-base);
+    color: var(--accent-electric);
 }
 
 .icon--gray {
     color: var(--gray-9);
 }
 
-.repo-card__point--last-edited {
-    position: relative;
-    left: 1.9rem;
-    font-size: 1.5rem;
-}
-
 .repo-card__image--octocat {
-    --side-size: 1.7rem;
+    --side-size: 1.8rem;
     width: var(--side-size);
     height: var(--side-size);
-    margin-right: 0.4rem;
-    transform: translateY(3px);
+    margin-right: 0.2rem;
+    transform: translateY(2px);
+    filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.35));
 }

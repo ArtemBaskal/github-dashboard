@@ -1,25 +1,67 @@
 .header__container {
-    height: 5rem;
-    background-color: var(--purple-base);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 7.2rem;
+    padding: 0 3.2rem;
+    background-color: rgba(15, 23, 42, 0.85);
     background-image: var(--blue-gradient);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.45);
 }
 
 .header__link {
     display: flex;
     align-items: center;
+    gap: 1.6rem;
     width: fit-content;
+    color: var(--text-primary);
+}
+
+.header__brand-mark {
+    width: 3.6rem;
+    height: 3.6rem;
+    display: block;
 }
 
 .header__link--name {
-    color: var(--white-base);
-}
-
-.header__image {
-    height: 100%;
-    width: 100%;
+    color: var(--text-primary);
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
 }
 
 .header__link:hover .header__link--name,
 .header__link:focus .header__link--name {
-    color: var(--gray-e5);
+    color: var(--lightblue);
+}
+
+.header__auth-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    padding: 1.1rem 2.4rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 9999px;
+    background-color: var(--surface-card);
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.header__auth-button:hover,
+.header__auth-button:focus {
+    background-color: var(--surface-card-hover);
+    box-shadow: var(--shadow-base);
+}
+
+.header__auth-button:focus {
+    outline: none;
+}
+
+.header__auth-button:active {
+    transform: translateY(1px);
 }
