@@ -1,6 +1,7 @@
 import React, { forwardRef } from 'react';
 import { ROUTES } from 'utils/consts';
 import { Link } from 'react-router-dom';
+import { startGithubOAuth } from 'utils/githubAuth';
 import 'components/Header/index.css';
 
 const Header = forwardRef<HTMLHeadElement>((props, ref) => (
@@ -11,6 +12,9 @@ const Header = forwardRef<HTMLHeadElement>((props, ref) => (
       </svg>
       <h2 className="header__link--name">Dashboard</h2>
     </Link>
+    <button type="button" className="header__auth-button" onClick={startGithubOAuth}>
+      Sign in with GitHub
+    </button>
   </header>
 ));
 
