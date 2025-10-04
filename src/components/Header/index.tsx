@@ -1,5 +1,4 @@
 import React, { forwardRef } from 'react';
-import React from 'react';
 import { ROUTES } from 'utils/consts';
 import { Link } from 'react-router-dom';
 import { startGithubOAuth } from 'utils/githubAuth';
