@@ -14,8 +14,8 @@ const RepoCard = memo(({
   const currentLocale = useSelector((state: RootState) => state.i18n.currentLocale);
 
   return (
-    <main className="repo-card__container">
-      <div className="repo-card">
+    <article className="repo-card__container">
+      <div className="repo-card" tabIndex={0}>
         <h3 className="repo-card__name--title">
           {id ? (
             <Link
@@ -31,15 +31,12 @@ const RepoCard = memo(({
                 && stargazers_count >= 0 && (
                 <div className="repo-card__point">
                   <span className="icon--purple">&#9733;</span>
-                  &nbsp;
                   {stargazers_count.toLocaleString(currentLocale)}
                 </div>
         )}
         {updated_at && (
         <span className="repo-card__point repo-card__point--last-edited">
-          {`${t('last_update')}:`}
-          &nbsp;
-          {`${formatDate(updated_at, currentLocale)}`}
+          {`${t('last_update')}: ${formatDate(updated_at, currentLocale)}`}
         </span>
         )}
         {html_url && (
@@ -51,7 +48,7 @@ const RepoCard = memo(({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <svg className="repo-card__image--octocat">
+            <svg className="repo-card__image--octocat" role="img" aria-hidden="true">
               <image href={`${process.env.PUBLIC_URL}/github-logo.svg`} width="17" height="17" />
             </svg>
             {new URL(html_url).pathname.slice(1)}
@@ -59,8 +56,7 @@ const RepoCard = memo(({
         </div>
         )}
       </div>
-      <br />
-    </main>
+    </article>
   );
 }, shallowEqual);
 
