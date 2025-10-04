@@ -63,8 +63,3 @@ body {
     background-color: var(--bg-body);
     color: var(--text-primary);
 }
-
-a:hover,
-a:focus {
-    color: var(--purple-base);
-}
