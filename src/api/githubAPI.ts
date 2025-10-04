@@ -96,20 +96,21 @@ export const fetchLanguages = async (url: string): Promise<string[] | [] | strin
 
 axios.interceptors.request.use((config: Partial<IConfig> = {}) => {
   try {
-    // eslint-disable-next-line global-require
-    const { GITHUB_OAUTH_TOKEN } = require('secret.json');
+    const envToken = process.env.REACT_APP_GITHUB_OAUTH_TOKEN as string | undefined;
+    const windowToken = typeof window !== 'undefined' ? (window as any).__GITHUB_OAUTH_TOKEN__ : undefined;
+    const GITHUB_OAUTH_TOKEN = envToken || windowToken;
 
-    if (!GITHUB_OAUTH_TOKEN) {
-      throw new Error('No github OAuth Access Token provided or config field key "GITHUB_OAUTH_TOKEN" is misspelled.');
+    if (GITHUB_OAUTH_TOKEN) {
+      // eslint-disable-next-line no-param-reassign
+      config.headers = { ...config.headers, Authorization: `token ${GITHUB_OAUTH_TOKEN}` };
+    } else {
+      log.error('No github OAuth Access Token provided. Set REACT_APP_GITHUB_OAUTH_TOKEN or window.__GITHUB_OAUTH_TOKEN__.');
+      log.error(`Read the README Access token section for more details: ${PROJECT_REPO_LINK}#access-token`);
     }
-
-    // eslint-disable-next-line no-param-reassign
-    config.headers = { ...config.headers, Authorization: `token ${GITHUB_OAUTH_TOKEN}` };
   } catch (e) {
     log.error(e);
     log.error(`Read the README Access token section for more details: ${PROJECT_REPO_LINK}#access-token`);
   } finally {
-    // eslint-disable-next-line no-unsafe-finally
     return config;
   }
 });
