@@ -14,6 +14,13 @@
     color: var(--white-base);
 }
 
+.header__title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-left: 1rem;
+    letter-spacing: 0.6px;
+}
+
 .header__image {
     height: 100%;
     width: 100%;
@@ -22,4 +29,35 @@
 .header__link:hover .header__link--name,
 .header__link:focus .header__link--name {
     color: var(--gray-e5);
+}
+
+.language-selector__container {
+    position: absolute;
+    right: 12rem;
+    top: 1.6rem;
+    font-weight: 100;
+    font-size: 1.6rem;
+    border-radius: 50%;
+}
+
+.language-selector {
+    margin-left: 1rem;
+    height: 3rem;
+    padding: 0 1.5rem;
+    cursor: pointer;
+    background-color: transparent;
+    color: var(--white-base);
+    border: 0.2px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10rem;
+}
+
+.language-selector option {
+    outline: 0;
+    background-color: transparent;
+    color: var(--white-base);
+}
+
+.language-selector:focus {
+    box-shadow: var(--shadow-base);
+    outline: 0;
 }

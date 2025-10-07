@@ -1,20 +1,29 @@
 .repo-list {
     list-style: none;
     padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+    gap: 1.4rem;
 }
 
 .repos-list__container {
-    width: 50%;
+    width: 100%;
 }
 
 .repo-list--item {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
     padding: 1rem;
-    border-top: 1px solid var(--gray-e5);
+    border-top: none;
+    aspect-ratio: 1 / 1;
+    min-height: 24rem;
+    overflow: hidden;
 }
 
-.repo-list--item:first-child {
-    padding: 0 1rem;
-    border-top: none;
+.repo-list--item:hover .repo-card__card {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(2,6,23,.12);
 }
 
 .repos-list__info--empty {
@@ -23,12 +32,14 @@
 
 @media (max-width: 768px) {
     .repos-list__container {
-        width: 70%;
+        width: 100%;
+        padding: 0 1rem;
     }
 }
 
 @media (max-width: 525px) {
     .repos-list__container {
         width: 100%;
+        padding: 0 0.5rem;
     }
 }
